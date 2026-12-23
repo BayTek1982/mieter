@@ -15,13 +15,14 @@ Zuletzt bearbeitet: 23.12.2026
 - Im Artefakt ist Drucken gesperrt: dort wird eine Datei zum Drucken gespeichert
 
 ## Offen / als Nächstes
-1. GitHub Pages einschalten (falls nötig), Adresse und HTTPS prüfen
+1. Auf einem echten Handy testen und installieren
 2. Reform beobachten. Sobald sie im Bundesgesetzblatt steht: inhalt.js, Rechner und Stand-Datum anpassen
 3. Impressum klären (öffentliche Webseite)
 4. Shorts und Reels: erst später
 
 ## Warten auf Tekin
-- GitHub Pages in den Repo-Einstellungen einschalten, danach „Enforce HTTPS“
+- Text oder Link für das Impressum
+- Kurz prüfen, ob „Enforce HTTPS“ angehakt ist
 
 ## Ungeprüft
 - 13 zentrale Paragrafen am 23.12.2026 am Original (gesetze-im-internet.de) geprüft: stimmen. Urteile und Reform nur über Websuche
@@ -31,6 +32,6 @@ Zuletzt bearbeitet: 23.12.2026
 - 23.12.2026 · App komplett · Anteil am Limit nicht messbar
 
 ## Wo liegt was
-- Webseite: https://mieter.kompassapps.de (Dateien am 23.12.2026 hochgeladen, DNS stimmt, GitHub Pages noch aus: Fehler 404)
+- Webseite: https://mieter.kompassapps.de (online seit 23.12.2026, Zertifikat, Drucken und Offline-Betrieb geprüft)
 - Artefakt: https://claude.ai/artifact/FFvfNRLoitUmjSwCKjnpoe
 - Quelldateien: Ordner mieter-bau (Inhalte in inhalt.js, danach „python3 bauen.py“)
