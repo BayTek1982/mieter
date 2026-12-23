@@ -24,13 +24,13 @@ Zuletzt bearbeitet: 23.12.2026
 - GitHub Pages in den Repo-Einstellungen einschalten, danach „Enforce HTTPS“
 
 ## Ungeprüft
-- Gesetzestexte wurden über Websuche geprüft, die Originalseiten ließen sich hier nicht direkt öffnen
+- 13 zentrale Paragrafen am 23.12.2026 am Original (gesetze-im-internet.de) geprüft: stimmen. Urteile und Reform nur über Websuche
 - Kein Test auf echtem iPhone oder Android-Gerät, keine Prüfung durch einen Juristen
 
 ## Verbrauch bisher
 - 23.12.2026 · App komplett · Anteil am Limit nicht messbar
 
 ## Wo liegt was
-- Webseite: https://mieter.kompassapps.de (Dateien am 23.12.2026 hochgeladen, Aufruf noch ungeprüft)
+- Webseite: https://mieter.kompassapps.de (Dateien am 23.12.2026 hochgeladen, DNS stimmt, GitHub Pages noch aus: Fehler 404)
 - Artefakt: https://claude.ai/artifact/FFvfNRLoitUmjSwCKjnpoe
 - Quelldateien: Ordner mieter-bau (Inhalte in inhalt.js, danach „python3 bauen.py“)
