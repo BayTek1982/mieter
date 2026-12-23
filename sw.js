@@ -1,5 +1,5 @@
 /* Mieter-Kompass: läuft auch ohne Internet. Speichert nur die App-Dateien, keine Eingaben. */
-const V='mieter-8cfe1967b1',D=['./','index.html','manifest.json','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png'];
+const V='mieter-8cfe1967b1-a',D=['./','index.html','manifest.json','icon-192.png','icon-512.png','kompass-start.js','kompass-farben.js','icon-maskable-512.png','apple-touch-icon.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(D)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('mieter-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
